@@ -1,0 +1,6 @@
+
+pandas
+matplotlib
+ebooklib
+beautifulsoup4
+wordcloud
